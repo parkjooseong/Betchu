@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+  <title>배츄 · 별빛 알 뒷면</title>
+  <defs>
+    <path id="shell" d="M256 98C328 98 391 216 391 298C391 384 334 435 256 435C178 435 121 384 121 298C121 216 184 98 256 98Z"/>
+    <radialGradient id="pearl" gradientUnits="userSpaceOnUse" cx="204" cy="181" r="277"
+       gradientTransform="translate(47 0) scale(.77 1)">
+      <stop offset="0" stop-color="#FFFDFE"/>
+      <stop offset=".32" stop-color="#F6F3FF"/>
+      <stop offset=".57" stop-color="#E8E2FC"/>
+      <stop offset=".75" stop-color="#D2C7F1"/>
+      <stop offset=".9" stop-color="#B5A6D9"/>
+      <stop offset="1" stop-color="#9285B8"/>
+    </radialGradient>
+    <radialGradient id="rim" cx=".5" cy=".52" r=".51" fx=".39" fy=".37">
+      <stop offset=".56" stop-color="#71618B" stop-opacity="0"/>
+      <stop offset=".88" stop-color="#71618B" stop-opacity=".16"/>
+      <stop offset=".967" stop-color="#71618B" stop-opacity=".29"/>
+      <stop offset="1" stop-color="#D7CEFF" stop-opacity=".52"/>
+    </radialGradient>
+    <radialGradient id="bounce" gradientUnits="userSpaceOnUse" cx="248" cy="440" r="164"
+       gradientTransform="translate(0 246.4) scale(1 .44)">
+      <stop stop-color="#FFDDF4" stop-opacity=".78"/>
+      <stop offset=".54" stop-color="#FFDDF4" stop-opacity=".31"/>
+      <stop offset="1" stop-color="#FFDDF4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="luster" gradientUnits="userSpaceOnUse" cx="199" cy="155" r="66"
+       gradientTransform="translate(199 155) rotate(-49) scale(1 .47) translate(-199 -155)">
+      <stop stop-color="white" stop-opacity=".91"/>
+      <stop offset=".43" stop-color="white" stop-opacity=".54"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x1=".28" y1="0" x2=".67" y2="1">
+      <stop stop-color="#D2C7F1"/>
+      <stop offset=".58" stop-color="#B5A6D9" stop-opacity=".63"/>
+      <stop offset="1" stop-color="#71618B" stop-opacity=".77"/>
+    </linearGradient>
+  </defs>
+
+  <g id="shell-lighting">
+    <use xlink:href="#shell" fill="url(#pearl)"/>
+    <use xlink:href="#shell" fill="url(#rim)"/>
+    <use xlink:href="#shell" fill="url(#bounce)"/>
+    <use xlink:href="#shell" fill="url(#luster)" stroke="url(#edge)" stroke-width="1.2"/>
+    <path d="M167 202C181 164 210 128 238 119C208 135 183 170 167 202Z" fill="white" opacity=".54"/>
+    <path d="M382 264C395 318 370 383 339 398C373 369 385 320 382 264Z" fill="#D7CEFF" opacity=".43"/>
+  </g>
+</svg>

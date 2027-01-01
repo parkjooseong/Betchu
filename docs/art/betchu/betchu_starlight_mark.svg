@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="512" height="512" viewBox="0 0 512 512">
+  <title>배츄 · 별빛 알 표식</title>
+  <defs>
+    <g id="starlight-motif">
+      <path d="M246 166
+        C250 157 262 157 266 166 L278 187 L302 191
+        C312 193 315 204 308 211 L291 229 L294 251
+        C295 261 286 267 277 262 L256 251 L235 262
+        C226 267 217 261 218 251 L221 229 L204 211
+        C197 204 200 193 210 191 L234 187Z"/>
+    </g>
+    <linearGradient id="starlight-bevel" gradientUnits="userSpaceOnUse" x1="249" y1="166" x2="273" y2="256">
+      <stop stop-color="#f8bf56"/>
+      <stop offset=".36" stop-color="#efa12c"/>
+      <stop offset=".83" stop-color="#d37917"/>
+      <stop offset="1" stop-color="#bd6219"/>
+    </linearGradient>
+    <radialGradient id="starlight-gold" gradientUnits="userSpaceOnUse" cx="237" cy="174" r="94">
+      <stop stop-color="#fff294"/>
+      <stop offset=".46" stop-color="#ffd74c"/>
+      <stop offset=".8" stop-color="#ffb32c"/>
+      <stop offset="1" stop-color="#f3981f"/>
+    </radialGradient>
+  </defs>
+  <g stroke-linejoin="round">
+    <use xlink:href="#starlight-motif" y="4" fill="#a14910" stroke="#a14910" stroke-width="7" opacity=".06"/>
+    <use xlink:href="#starlight-motif" y="3.5" fill="#bd6116" stroke="#bd6116" stroke-width="3" opacity=".14"/>
+    <use xlink:href="#starlight-motif" y="2" fill="url(#starlight-bevel)" stroke="url(#starlight-bevel)" stroke-width="2"/>
+    <use xlink:href="#starlight-motif" fill="url(#starlight-gold)" stroke="url(#starlight-bevel)" stroke-width="1.5"/>
+  </g>
+  <g fill="none" stroke="#fffaca" stroke-linecap="round" opacity=".86">
+    <path d="M211 202 Q214 200 224 199 M246 188 L254 173" stroke-width="6"/>
+    <path d="M227 250 L229 239" stroke-width="3.5" opacity=".7"/>
+  </g>
+</svg>

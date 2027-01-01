@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="512" height="512" viewBox="0 0 512 512">
+  <title>배츄 · 숲 알 표식</title>
+  <defs>
+    <g id="forest-motif">
+      <path d="M251 213
+        C246 187 267 167 299 164
+        Q309 163 309 173
+        C309 206 293 225 265 224
+        Q260 237 262 252
+        C263 261 249 263 248 253
+        Q247 244 245 239
+        C217 241 201 223 201 197
+        Q201 188 210 188
+        C230 189 245 198 251 213Z"/>
+    </g>
+    <linearGradient id="forest-bevel" gradientUnits="userSpaceOnUse" x1="249" y1="166" x2="273" y2="256">
+      <stop stop-color="#f8bf56"/>
+      <stop offset=".36" stop-color="#efa12c"/>
+      <stop offset=".83" stop-color="#d37917"/>
+      <stop offset="1" stop-color="#bd6219"/>
+    </linearGradient>
+    <radialGradient id="forest-gold" gradientUnits="userSpaceOnUse" cx="237" cy="174" r="94">
+      <stop stop-color="#fff294"/>
+      <stop offset=".46" stop-color="#ffd74c"/>
+      <stop offset=".8" stop-color="#ffb32c"/>
+      <stop offset="1" stop-color="#f3981f"/>
+    </radialGradient>
+  </defs>
+  <g stroke-linejoin="round">
+    <use xlink:href="#forest-motif" y="4" fill="#a14910" stroke="#a14910" stroke-width="7" opacity=".06"/>
+    <use xlink:href="#forest-motif" y="3.5" fill="#bd6116" stroke="#bd6116" stroke-width="3" opacity=".14"/>
+    <use xlink:href="#forest-motif" y="2" fill="url(#forest-bevel)" stroke="url(#forest-bevel)" stroke-width="2"/>
+    <use xlink:href="#forest-motif" fill="url(#forest-gold)" stroke="url(#forest-bevel)" stroke-width="1.5"/>
+  </g>
+  <path d="M252 238 Q254 207 288 185 Q262 212 260 239 Q256 245 252 238Z" fill="#bf641d" opacity=".75"/>
+  <path d="M219 205 Q245 215 253 236 L248 240 Q242 224 219 205Z" fill="#c56b1a" opacity=".83"/>
+  <g fill="none" stroke="#fffaca" stroke-linecap="round" opacity=".86">
+    <path d="M261 202 Q264 183 288 176 M211 200 Q210 208 215 216" stroke-width="6"/>
+    <path d="M267 215 Q274 203 286 193 M224 201 L230 204" stroke-width="3.5" opacity=".85"/>
+  </g>
+</svg>

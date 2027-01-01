@@ -8,3 +8,8 @@ backend.zip
 **/.env
 **/.env.*
 !**/.env.example
+
+# Local builds, rendered checks and source artwork exports
+/output/
+/nature-characters-*/
+/nature-mascots-*/

@@ -1,0 +1,21 @@
+@font-face {
+  font-family: 'Stars';
+  src: url('./Stars-Regular.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  ascent-override: 86%;
+  descent-override: 14%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: 'Cafe24 Ssurround';
+  src: url('./Cafe24Ssurround.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  ascent-override: 78%;
+  descent-override: 22%;
+  line-gap-override: 0%;
+}
