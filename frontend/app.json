@@ -21,7 +21,7 @@
     },
     "web": {
       "output": "static",
-      "favicon": "./assets/images/favicon.png"
+      "favicon": "./assets/images/betchu/betchu_starlight_egg.png"
     },
     "plugins": [
       "expo-router",

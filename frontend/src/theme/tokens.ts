@@ -15,6 +15,13 @@ export const colors = {
   danger: '#A33A3A',
 } as const;
 
+export const characterPalettes = {
+  STARLIGHT: { sky: '#F5F0FF', halo: '#EAE1FC', ink: '#654493' },
+  WAVE: { sky: '#EBF8FF', halo: '#D4EFFF', ink: '#145E95' },
+  SUNSET: { sky: '#FFF2E9', halo: '#FFE2CD', ink: '#A03B27' },
+  FOREST: { sky: '#F1F6E3', halo: '#E3EEC6', ink: '#436020' },
+} as const;
+
 export const spacing = {
   xs: 4,
   sm: 8,

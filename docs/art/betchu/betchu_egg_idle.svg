@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="512" height="512" viewBox="0 0 512 512">
+  <title>배츄 · 잠든 알</title>
+  <defs>
+    <path id="shell" d="M256 100
+      C331 100 393 215 393 298
+      C393 384 334 436 256 436
+      C178 436 119 384 119 298
+      C119 215 181 100 256 100Z"/>
+    <radialGradient id="ivory" gradientUnits="userSpaceOnUse" cx="202" cy="183" r="267">
+      <stop stop-color="#fffef9"/>
+      <stop offset=".32" stop-color="#fff9eb"/>
+      <stop offset=".60" stop-color="#ffefd6"/>
+      <stop offset=".77" stop-color="#f7ddc0"/>
+      <stop offset=".91" stop-color="#e4c1ae"/>
+      <stop offset="1" stop-color="#c8a29a"/>
+    </radialGradient>
+    <radialGradient id="rim" cx=".5" cy=".5" r=".506">
+      <stop offset=".65" stop-color="#d49454" stop-opacity="0"/>
+      <stop offset=".85" stop-color="#bc7c45" stop-opacity=".08"/>
+      <stop offset=".94" stop-color="#92564a" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#ffecd4" stop-opacity=".55"/>
+    </radialGradient>
+    <linearGradient id="edge" x2=".28" y2="1">
+      <stop stop-color="#c99a76" stop-opacity=".55"/>
+      <stop offset=".25" stop-color="#edceaa" stop-opacity=".5"/>
+      <stop offset=".83" stop-color="#b58371" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#956256" stop-opacity=".45"/>
+    </linearGradient>
+    <radialGradient id="bounce" gradientUnits="userSpaceOnUse" cx="264" cy="465" r="162"
+                    gradientTransform="translate(0 209.25) scale(1 .55)">
+      <stop stop-color="#ffefd0"/>
+      <stop offset=".42" stop-color="#ffe2bc" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#ffdbbe" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="light">
+      <stop stop-color="white"/>
+      <stop offset=".54" stop-color="white" stop-opacity=".72"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="opal" x1=".38" y1="0" x2=".7" y2="1">
+      <stop stop-color="#fffef9" stop-opacity=".97"/>
+      <stop offset=".55" stop-color="#fff8ed" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#ffe3c1" stop-opacity=".3"/>
+    </linearGradient>
+    <radialGradient id="peach">
+      <stop stop-color="#ff9877" stop-opacity=".8"/>
+      <stop offset=".6" stop-color="#ff9776" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#ff9978" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cocoa" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#76443c"/>
+      <stop offset="1" stop-color="#492738"/>
+    </linearGradient>
+    <path id="lids" d="M185 286 C190 300 210 301 217 288 M295 288 C302 301 322 300 327 286"/>
+    <path id="smile" d="M245 307 C249 316 263 316 267 307"/>
+  </defs>
+
+  <g id="shell-finish">
+    <use xlink:href="#shell" fill="url(#ivory)"/>
+    <use xlink:href="#shell" fill="url(#rim)"/>
+    <use xlink:href="#shell" fill="url(#bounce)" stroke="url(#edge)" stroke-width="1.5"/>
+    <ellipse cx="212" cy="155" rx="52" ry="26" transform="rotate(-43 212 155)" fill="url(#light)"/>
+    <ellipse cx="207" cy="147" rx="21" ry="9" transform="rotate(-43 207 147)" fill="white" opacity=".94"/>
+    <ellipse cx="235" cy="130" rx="6.5" ry="4.7" transform="rotate(-21 235 130)" fill="white"/>
+    <ellipse cx="185" cy="171" rx="5" ry="3" transform="rotate(-55 185 171)" fill="white"/>
+  </g>
+
+  <g id="pearls" fill="url(#opal)">
+    <ellipse cx="158" cy="238" rx="12" ry="21" transform="rotate(18 158 238)"/>
+    <ellipse cx="179" cy="210" rx="7" ry="9" transform="rotate(23 179 210)"/>
+    <ellipse cx="142" cy="273" rx="4.8" ry="7.7" transform="rotate(10 142 273)"/>
+    <ellipse cx="342" cy="219" rx="12" ry="17.5" transform="rotate(-26 342 219)" opacity=".76"/>
+    <ellipse cx="361" cy="248" rx="5.5" ry="8.2" transform="rotate(-18 361 248)" opacity=".82"/>
+    <ellipse cx="349" cy="363" rx="13" ry="18" transform="rotate(32 349 363)" opacity=".55"/>
+    <ellipse cx="323" cy="384" rx="7.6" ry="9.4" transform="rotate(47 323 384)" opacity=".56"/>
+    <ellipse cx="175" cy="358" rx="7.5" ry="9.4" transform="rotate(-32 175 358)" opacity=".7"/>
+  </g>
+
+  <!-- The species overlays share a registration point at (256, 211). -->
+  <g id="sleeping-face">
+    <ellipse cx="177" cy="318" rx="31" ry="18" fill="url(#peach)" transform="rotate(7 177 318)"/>
+    <ellipse cx="335" cy="318" rx="31" ry="18" fill="url(#peach)" transform="rotate(-7 335 318)"/>
+    <g fill="none" stroke-linecap="round">
+      <use xlink:href="#lids" y="2.5" stroke="#fff9ea" opacity=".88" stroke-width="12"/>
+      <use xlink:href="#smile" y="2" stroke="#fff9ea" opacity=".8" stroke-width="8"/>
+      <use xlink:href="#lids" stroke="url(#cocoa)" stroke-width="11"/>
+      <use xlink:href="#smile" stroke="url(#cocoa)" stroke-width="7"/>
+    </g>
+  </g>
+</svg>

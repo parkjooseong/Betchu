@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="512" height="512" viewBox="0 0 512 512">
+  <title>배츄 · 노을 알 표식</title>
+  <defs>
+    <g id="sunset-motif">
+      <path d="M221 213 C223 195 238 182 256 182
+        C274 182 289 195 291 213 Q292 219 285 219
+        H227 Q220 219 221 213Z"/>
+      <rect x="250" y="158" width="12" height="16" rx="6"/>
+      <rect x="212" y="174" width="12" height="16" rx="6" transform="rotate(-46 218 182)"/>
+      <rect x="288" y="174" width="12" height="16" rx="6" transform="rotate(46 294 182)"/>
+      <circle cx="205" cy="206" r="6"/>
+      <circle cx="307" cy="206" r="6"/>
+      <rect x="204" y="228" width="104" height="12" rx="6"/>
+      <rect x="226" y="249" width="60" height="11" rx="5.5"/>
+    </g>
+    <linearGradient id="sunset-bevel" gradientUnits="userSpaceOnUse" x1="249" y1="166" x2="273" y2="256">
+      <stop stop-color="#f8bf56"/>
+      <stop offset=".36" stop-color="#efa12c"/>
+      <stop offset=".83" stop-color="#d37917"/>
+      <stop offset="1" stop-color="#bd6219"/>
+    </linearGradient>
+    <radialGradient id="sunset-gold" gradientUnits="userSpaceOnUse" cx="237" cy="174" r="94">
+      <stop stop-color="#fff294"/>
+      <stop offset=".46" stop-color="#ffd74c"/>
+      <stop offset=".8" stop-color="#ffb32c"/>
+      <stop offset="1" stop-color="#f3981f"/>
+    </radialGradient>
+  </defs>
+  <g stroke-linejoin="round">
+    <use xlink:href="#sunset-motif" y="4" fill="#a14910" stroke="#a14910" stroke-width="7" opacity=".06"/>
+    <use xlink:href="#sunset-motif" y="3.5" fill="#bd6116" stroke="#bd6116" stroke-width="3" opacity=".14"/>
+    <use xlink:href="#sunset-motif" y="2" fill="url(#sunset-bevel)" stroke="url(#sunset-bevel)" stroke-width="2"/>
+    <use xlink:href="#sunset-motif" fill="url(#sunset-gold)" stroke="url(#sunset-bevel)" stroke-width="1.5"/>
+  </g>
+  <g fill="none" stroke="#fffaca" stroke-linecap="round" opacity=".86">
+    <path d="M232 206 Q238 193 252 191" stroke-width="6"/>
+    <path d="M213 232 H241 M234 253 H246 M254 163 V166 M215 179l2 2 M296 178l-2 2" stroke-width="3"/>
+  </g>
+</svg>

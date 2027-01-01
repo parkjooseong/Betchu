@@ -1,7 +1,10 @@
-import { StyleSheet, Text, View } from 'react-native';
+import { Link } from 'expo-router';
+import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { env } from '@/config/env';
+import { BetchuPortrait } from '@/features/betchu/betchu-portrait';
+import { speciesCodes } from '@/features/betchu/characters';
 import { colors, radius, spacing, typography } from '@/theme/tokens';
 
 const setupItems = [
@@ -13,15 +16,23 @@ const setupItems = [
 export default function HomeScreen() {
   return (
     <SafeAreaView style={styles.safeArea}>
-      <View style={styles.container}>
-        <View style={styles.brandMark} accessibilityElementsHidden>
-          <Text style={styles.brandEmoji}>🥚</Text>
+      <ScrollView contentContainerStyle={styles.container}>
+        <View style={styles.eggs}>
+          {speciesCodes.map((species) => (
+            <BetchuPortrait key={species} species={species} growthStage="EGG" size={64} />
+          ))}
         </View>
 
         <Text accessibilityRole="header" style={styles.title}>
           BETCHU
         </Text>
         <Text style={styles.subtitle}>우리 둘의 베팅 몬스터</Text>
+
+        <Link href="/characters" asChild>
+          <Pressable style={styles.gallery}>
+            <Text style={styles.galleryText}>배츄 도감 열기</Text>
+          </Pressable>
+        </Link>
 
         <View style={styles.card}>
           <Text style={styles.cardTitle}>개발 환경 준비 완료</Text>
@@ -45,7 +56,7 @@ export default function HomeScreen() {
         <Text style={styles.helpText}>
           다음 구현 순서는 로그인 → 커플 연결 → 스타팅 배츄입니다.
         </Text>
-      </View>
+      </ScrollView>
     </SafeAreaView>
   );
 }
@@ -56,22 +67,28 @@ const styles = StyleSheet.create({
     backgroundColor: colors.background,
   },
   container: {
-    flex: 1,
+    flexGrow: 1,
     justifyContent: 'center',
     padding: spacing.xl,
     gap: spacing.md,
   },
-  brandMark: {
-    alignItems: 'center',
-    justifyContent: 'center',
+  eggs: {
     alignSelf: 'center',
-    width: 104,
-    height: 104,
-    borderRadius: 52,
-    backgroundColor: colors.brandSoft,
+    flexDirection: 'row',
+    justifyContent: 'center',
+    flexWrap: 'wrap',
   },
-  brandEmoji: {
-    fontSize: 56,
+  gallery: {
+    alignSelf: 'center',
+    borderRadius: radius.pill,
+    paddingHorizontal: spacing.lg,
+    paddingVertical: spacing.md,
+    backgroundColor: colors.brandStrong,
+  },
+  galleryText: {
+    ...typography.body,
+    fontWeight: '700',
+    color: colors.surface,
   },
   title: {
     marginTop: spacing.sm,

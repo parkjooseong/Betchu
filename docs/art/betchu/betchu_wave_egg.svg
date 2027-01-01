@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+  <title>배츄 · 파도 알</title>
+  <defs>
+    <path id="shell" d="M256 98C328 98 391 216 391 298C391 384 334 435 256 435C178 435 121 384 121 298C121 216 184 98 256 98Z"/>
+    <path id="sign" d="M173 294C207 283 208 219 271 216 305 214 331 236 332 264Q332 273 324 268C303 256 283 271 289 289 295 305 321 304 339 287Q346 282 344 291C336 328 296 349 254 345 212 341 184 320 171 303Q167 297 173 294ZM204 304C240 333 295 332 318 311 278 330 233 285 286 246 245 257 244 299 204 304Z"/>
+    <radialGradient id="pearl" gradientUnits="userSpaceOnUse" cx="204" cy="181" r="277"
+       gradientTransform="translate(47 0) scale(.77 1)">
+      <stop offset="0" stop-color="#FCFFFF"/>
+      <stop offset=".32" stop-color="#F1FCFF"/>
+      <stop offset=".57" stop-color="#D9F1FF"/>
+      <stop offset=".75" stop-color="#C1E2FA"/>
+      <stop offset=".9" stop-color="#A0C1DF"/>
+      <stop offset="1" stop-color="#799DC6"/>
+    </radialGradient>
+    <radialGradient id="rim" cx=".5" cy=".52" r=".51" fx=".39" fy=".37">
+      <stop offset=".56" stop-color="#61789A" stop-opacity="0"/>
+      <stop offset=".88" stop-color="#61789A" stop-opacity=".16"/>
+      <stop offset=".967" stop-color="#61789A" stop-opacity=".29"/>
+      <stop offset="1" stop-color="#AEFBFF" stop-opacity=".52"/>
+    </radialGradient>
+    <radialGradient id="bounce" gradientUnits="userSpaceOnUse" cx="248" cy="440" r="164"
+       gradientTransform="translate(0 246.4) scale(1 .44)">
+      <stop stop-color="#F1E3FF" stop-opacity=".78"/>
+      <stop offset=".54" stop-color="#F1E3FF" stop-opacity=".31"/>
+      <stop offset="1" stop-color="#F1E3FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="luster" gradientUnits="userSpaceOnUse" cx="199" cy="155" r="66"
+       gradientTransform="translate(199 155) rotate(-49) scale(1 .47) translate(-199 -155)">
+      <stop stop-color="white" stop-opacity=".91"/>
+      <stop offset=".43" stop-color="white" stop-opacity=".54"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x1=".28" y1="0" x2=".67" y2="1">
+      <stop stop-color="#C1E2FA"/>
+      <stop offset=".58" stop-color="#A0C1DF" stop-opacity=".63"/>
+      <stop offset="1" stop-color="#61789A" stop-opacity=".77"/>
+    </linearGradient>
+    <linearGradient id="paint" x1=".3" y1="0" x2=".6" y2="1">
+      <stop offset="0" stop-color="#72EEE9"/>
+      <stop offset=".25" stop-color="#21D2E1"/>
+      <stop offset=".68" stop-color="#149DDF"/>
+      <stop offset="1" stop-color="#265DBB"/>
+    </linearGradient>
+  </defs>
+
+  <g id="shell-lighting">
+    <use xlink:href="#shell" fill="url(#pearl)"/>
+    <use xlink:href="#shell" fill="url(#rim)"/>
+    <use xlink:href="#shell" fill="url(#bounce)"/>
+    <use xlink:href="#shell" fill="url(#luster)" stroke="url(#edge)" stroke-width="1.2"/>
+    <path d="M167 202C181 164 210 128 238 119C208 135 183 170 167 202Z" fill="white" opacity=".54"/>
+    <path d="M382 264C395 318 370 383 339 398C373 369 385 320 382 264Z" fill="#AEFBFF" opacity=".43"/>
+  </g>
+
+  <g id="inlay" fill-rule="evenodd">
+    <use xlink:href="#sign" y="2.7" fill="#FFFFFF" opacity=".73"/>
+    <use xlink:href="#sign" y="-2" fill="#17669A" opacity=".49"/>
+    <use xlink:href="#sign" fill="url(#paint)" stroke="#17669A" stroke-opacity=".34" stroke-width="1.2"/>
+  </g>
+</svg>
